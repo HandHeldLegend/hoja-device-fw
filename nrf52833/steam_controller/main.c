@@ -123,9 +123,13 @@ static const hoja_config_s _hoja_config = {
     .usb_pid = 0,
 
     .sinput = {
-        .gamepad_type       = SINPUT_SDL_GAMEPAD_TYPE_STEAM,
+        // PS5 for now: no SDL release has the Steam type yet, and the Steam client shows a
+        // trackpad for a PS5 gamepad and none for the Steam type (client of 2026-11-11)
+        .gamepad_type       = SINPUT_SDL_GAMEPAD_TYPE_PS5,
         .face_buttons_style = SINPUT_SDL_GAMEPAD_FACE_STYLE_ABXY,
         .gamepad_subtype    = 0,
+        // A PS5 gamepad has one touchpad, and Steam uses only the first of two
+        .touchpads_as_halves = true,
     },
 
     .sewn_layout = SEWN_LAYOUT_ABXY,

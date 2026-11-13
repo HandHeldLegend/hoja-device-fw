@@ -117,9 +117,9 @@ ones, as a generic gamepad with motion, the back buttons and capture; the PS5 ty
 trackpad, fed by the first finger of the first touchpad and nothing else. A build that went round
 that was tried on a controller, and the flick and lift handling above was checked in Steam with
 it: the PS5 type, and the two pads as the two fingers of one touchpad, the pad clicked or touched
-last as the first finger, so in Steam one pad at a time. It is not in this build. It is kept on
-the `steam-controller-split-touchpad` branches of this repository and the library, and on
-`single-surface-touchpad` in SINPUT-LIB-HID.
+last as the first finger, so in Steam one pad at a time. This branch is that build
+(`touchpads_as_halves` in `main.c`): `steam-controller-split-touchpad` here and in the library,
+with `single-surface-touchpad` of SINPUT-LIB-HID. The `steam-controller` branches are without it.
 
 ## Switch 2 (Bluetooth)
 
